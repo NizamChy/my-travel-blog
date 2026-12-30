@@ -184,6 +184,20 @@ export const PLACES: Place[] = [
     photo: photo("the-gang", "Nizam and a group of friends around a wooden table near Akilpur Beach"),
   },
   {
+    id: "panorama-jhum",
+    name: "Panorama Jhum",
+    bangla: "প্যানোরমা জুম রিজোর্ট",
+    area: "Kaptai, Rangamati",
+    lat: 22.508,
+    lon: 92.145,
+    url: `${FB}/881142395868022/`,
+    posted: "2021-09-11",
+    caption: "🌼🍂🌿🌞",
+    about:
+      "A riverside place to eat and picnic on the Chattogram–Kaptai road, with green hills across the water.",
+    photo: photo("autumn-sun", "The bow of a wooden boat on calm water below green hills at Panorama Jhum"),
+  },
+  {
     id: "iiuc",
     name: "IIUC campus",
     bangla: "আইআইইউসি",
@@ -239,14 +253,6 @@ export const ELSEWHERE: Post[] = [
     url: `${FB}/1068821953766731/`,
     posted: "2022-07-17",
     photo: photo("profile-sea-rocks", "Nizam standing on dark rocks with the sea behind", 600, 800),
-  },
-  {
-    id: "autumn-sun",
-    url: `${FB}/881142395868022/`,
-    posted: "2021-09-11",
-    caption: "🌼🍂🌿🌞 at প্যানোরমা জুম রিজোর্ট",
-    english: "At Panorama Jhum Resort",
-    photo: photo("autumn-sun", "The bow of a wooden boat on a calm lake below green hills"),
   },
   {
     id: "keep-calm",
