@@ -24,7 +24,11 @@ export type Place = Post & {
   lat: number;
   lon: number;
   video?: boolean;
+  /** Other posts from the same place, shown under the first. */
+  more?: Post[];
 };
+
+const PHOTO = "https://www.facebook.com/photo/?fbid=";
 
 const photo = (file: string, alt: string, width = 800, height = 600): Photo => ({
   file: `${file}.webp`,
@@ -34,6 +38,25 @@ const photo = (file: string, alt: string, width = 800, height = 600): Photo => (
 });
 
 export const PLACES: Place[] = [
+  {
+    id: "barek-tila",
+    name: "Barek Tila",
+    bangla: "বারেক টিলা",
+    area: "Tahirpur, Sunamganj",
+    lat: 25.192,
+    lon: 91.251,
+    url: `${PHOTO}1145254979456761`,
+    posted: "2022-11-07",
+    caption: "Okay! Peraa naii!!🤞🏻",
+    english: "Okay! No stress!",
+    about: "A low hill right on the Indian border. The red sign says that Bangladesh ends here.",
+    photo: photo(
+      "barek-tila",
+      "Nizam beside a red sign in Bangla that marks the border, hills behind",
+      800,
+      506,
+    ),
+  },
   {
     id: "sada-pathor",
     name: "Sada Pathor",
@@ -63,6 +86,21 @@ export const PLACES: Place[] = [
     photo: photo("jaflong", "Sun over the river at Jaflong, with a boat and a bank of round stones"),
   },
   {
+    id: "shreepur",
+    name: "Shreepur",
+    bangla: "শ্রীপুর চা বাগান",
+    area: "Jaintiapur, Sylhet",
+    lat: 25.155,
+    lon: 92.08,
+    url: `${PHOTO}953717721943822`,
+    posted: "2022-01-12",
+    caption: "এই ব্যস্ত শহর আর হতাশার ভীড় থেকে একটু দূরে, নিরবতা আর শান্তির খুঁজে ছুটে চলা নতুন কোন প্রান্তরে🚣🏻‍♂️🏕️",
+    english:
+      "A little away from this busy city and its crowd of disappointments, running to some new open land in search of quiet and peace",
+    about: "A tea garden near the road from Sylhet to Jaflong, with a long line of green hills behind it.",
+    photo: photo("shreepur", "Nizam from behind with arms wide open, facing tea bushes and green hills"),
+  },
+  {
     id: "tanguar-haor",
     name: "Tanguar Haor",
     bangla: "টাঙ্গুয়ার হাওর",
@@ -76,6 +114,19 @@ export const PLACES: Place[] = [
     about: "A wide wetland below the hills, protected as a Ramsar site. The post is a video of the tour.",
     video: true,
     photo: photo("tanguar-haor", "Green fields below cloudy hills near Tanguar Haor", 800, 450),
+    more: [
+      {
+        id: "tanguar-haor-swim",
+        url: `${PHOTO}1127737684541824`,
+        posted: "2022-10-13",
+        photo: photo(
+          "tanguar-haor-swim",
+          "Nizam in an orange life jacket in the water between trees",
+          700,
+          801,
+        ),
+      },
+    ],
   },
   {
     id: "lalakhal",
@@ -106,6 +157,24 @@ export const PLACES: Place[] = [
     about:
       "A freshwater swamp forest. In the rains the trees stand in water; in the dry months you can walk in.",
     photo: photo("ratargul", "Nizam sitting on a low, thick branch in Ratargul Swamp Forest"),
+  },
+  {
+    id: "lawachara",
+    name: "Lawachara",
+    bangla: "লাউয়াছড়া জাতীয় উদ্যান",
+    area: "Kamalganj, Moulvibazar",
+    lat: 24.329,
+    lon: 91.788,
+    url: `${PHOTO}1020549085260685`,
+    posted: "2022-05-04",
+    caption: "I am not lazy, I am on energy saving mode! 🤭",
+    about: "A national park in the forest near Srimongol, known for its hoolock gibbons.",
+    photo: photo(
+      "lawachara",
+      "Nizam under a gate of palm leaves decorated with stars and paper flowers",
+      600,
+      800,
+    ),
   },
   {
     id: "srimongol",
@@ -223,6 +292,30 @@ export const PLACES: Place[] = [
     english: "University of Chittagong",
     about: "A campus among hills. The photo shows the mosque on it.",
     photo: photo("chittagong-university", "The grey and white mosque at the University of Chittagong"),
+  },
+  {
+    id: "chattogram-zoo",
+    name: "Chattogram Zoo",
+    bangla: "চট্টগ্রাম চিড়িয়াখানা",
+    area: "Khulshi, Chattogram",
+    lat: 22.367,
+    lon: 91.796,
+    url: `${PHOTO}291716744810593`,
+    posted: "2018-12-07",
+    about: "The oldest post here: a day at the city zoo, where the zebras were busy eating.",
+    photo: photo("chattogram-zoo", "Three zebras eating from a tiled trough at Chattogram Zoo"),
+  },
+  {
+    id: "patenga",
+    name: "Patenga Sea Beach",
+    bangla: "পতেঙ্গা সমুদ্র সৈকত",
+    area: "Chattogram",
+    lat: 22.234,
+    lon: 91.792,
+    url: `${PHOTO}1021411981841062`,
+    posted: "2022-05-05",
+    about: "The city’s own beach, close to where the Karnaphuli river meets the sea.",
+    photo: photo("patenga", "Nizam as a dark shape against the sunset on Patenga beach", 600, 800),
   },
   {
     id: "coxs-bazar",

@@ -4,6 +4,7 @@ import { MAP, project, southness, spread } from "@/lib/geo";
 
 const LABEL_X = MAP.width + 34;
 const VIEW_WIDTH = 640;
+const LABEL_GAP = 38;
 
 const land = outline
   .map((ring) => {
@@ -18,7 +19,7 @@ const land = outline
 const dots = PLACES.map((place) => project(place.lat, place.lon));
 const labelYs = spread(
   dots.map((dot) => dot.y),
-  43,
+  LABEL_GAP,
   24,
   MAP.height - 24,
 );
@@ -63,9 +64,9 @@ export function MapPanel({ current }: { current: string | null }) {
             >
               <rect
                 x={LABEL_X - 8}
-                y={y - 21}
+                y={y - LABEL_GAP / 2}
                 width={VIEW_WIDTH - LABEL_X + 8}
-                height="42"
+                height={LABEL_GAP}
                 fill="transparent"
               />
               <path

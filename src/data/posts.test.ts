@@ -4,7 +4,7 @@ import { ELSEWHERE, PLACES } from "@/data/posts";
 import { MAP } from "@/lib/geo";
 import { longDate } from "@/lib/date";
 
-const all = [...PLACES, ...ELSEWHERE];
+const all = [...PLACES.flatMap((p) => [p, ...(p.more ?? [])]), ...ELSEWHERE];
 
 describe("posts", () => {
   it("lists the places from north to south", () => {
