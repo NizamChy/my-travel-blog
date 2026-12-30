@@ -8,7 +8,7 @@ Travel posts from Bangladesh, in order from the hills in the north to the sea in
 
 ## Features
 
-- Fourteen places, each with a photo, the words of the original Facebook post and a link to it.
+- Nineteen places, each with a photo, the words of the original Facebook post and a link to it.
 - A map that follows along as you scroll and turns from hill green to sea blue on the way south.
 - Every name on the map is a link, so a single place can be shared, for example `/#ratargul`.
 - Bangla captions come with an English translation.
