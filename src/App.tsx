@@ -30,7 +30,7 @@ export function App() {
       </div>
       <Elsewhere />
       <footer className="bg-sea px-5 py-10 text-white sm:px-10">
-        <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-x-10 gap-y-3 text-lg">
+        <div className="mx-auto flex max-w-6xl flex-wrap justify-between gap-x-10 gap-y-3 pr-14 text-lg">
           <p>Photos and words by Nizam Chowdhury.</p>
           <p>
             <a
