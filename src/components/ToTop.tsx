@@ -1,6 +1,9 @@
 import { useEffect, useState } from "react";
 
-/** A round button that brings the reader back to the top once the hero is gone. */
+/**
+ * A round button that brings the reader back to the top once the hero is gone.
+ * It sits a little high because Netlify puts its own badge in the corner below.
+ */
 export function ToTop() {
   const [shown, setShown] = useState(false);
 
@@ -23,7 +26,7 @@ export function ToTop() {
       onClick={goUp}
       aria-label="Go to top"
       title="Go to top"
-      className={`group fixed right-4 bottom-4 z-20 size-14 overflow-hidden rounded-full bg-sky shadow-lg ring-3 shadow-ink/25 ring-white transition-all duration-300 sm:right-7 sm:bottom-7 sm:size-16 ${shown ? "" : "invisible translate-y-6 opacity-0"}`}
+      className={`group fixed right-4 bottom-18 z-20 size-14 overflow-hidden rounded-full bg-sky shadow-lg ring-3 shadow-ink/25 ring-white transition-all duration-300 sm:right-7 sm:size-16 ${shown ? "" : "invisible translate-y-6 opacity-0"}`}
     >
       <svg viewBox="0 0 64 64" aria-hidden="true" className="size-full">
         <g className="transition-transform duration-300 group-hover:-translate-y-1.5">
