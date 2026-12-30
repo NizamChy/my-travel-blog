@@ -1,58 +1,26 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Travel Blog</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bitter:wght@100;400&display=swap"
-      rel="stylesheet"
+    <meta name="theme-color" content="#66c3ef" />
+    <title>From the hills to the sea: my travel blog</title>
+    <meta
+      name="description"
+      content="Travel posts from Bangladesh, from the stones of Sada Pathor in the north to the beach at Cox’s Bazar in the south."
     />
-    <link rel="stylesheet" href="style.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="From the hills to the sea" />
+    <meta
+      property="og:description"
+      content="My travel posts from Bangladesh, in order from north to south."
+    />
+    <meta property="og:image" content="https://hills-to-sea.netlify.app/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
-    <header>
-      <header>
-        <div class="logo">
-          <a href="#"><img src="images/logo1.png " alt="logo" /></a>
-        </div>
-        <nav class="nav-menu">
-          <ul>
-            <li><a href="#">Home </a></li>
-            <li><a href="#">Destinations</a></li>
-            <li><a href="#">Foods</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
-          </ul>
-        </nav>
-      </header>
-    </header>
-    <main>
-      <section class="blog-content">
-        <div class="bg-image">
-          <img src="images/logo.png" alt="" />
-        </div>
-        <div class="blogs">
-          <h1>Let's explore the world together.</h1>
-          <p>My Best Travel Memories</p>
-          <a href="#" class="explore-button">Lets Explore!</a>
-        </div>
-      </section>
-      <!-- Popular Places -->
-      <section class="places">
-        <h2>Popular Places</h2>
-        <div class="places-grid">
-          <div class="places-item"></div>
-          <div class="places-item"></div>
-          <div class="places-item"></div>
-        </div>
-      </section>
-    </main>
-    <!-- 
-    <p>Enjoy Happy Day</p>
-    
-    <img src="images/logo.png" alt="travel logo" /> -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

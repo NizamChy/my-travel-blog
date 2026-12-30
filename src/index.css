@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Anek Bangla draws both scripts. Only the English headings use its wide
+   letters, so Bangla loads the much smaller file without the width axis. */
+@font-face {
+  font-family: "Anek Bangla Variable";
+  font-display: swap;
+  font-weight: 100 800;
+  font-stretch: 75% 125%;
+  src: url("@fontsource-variable/anek-bangla/files/anek-bangla-latin-standard-normal.woff2") format("woff2");
+  unicode-range: U+20-7E, U+A0-FF, U+2013-2014, U+2018-201A, U+201C-201E, U+2026;
+}
+@font-face {
+  font-family: "Anek Bangla Variable";
+  font-display: swap;
+  font-weight: 100 800;
+  src: url("@fontsource-variable/anek-bangla/files/anek-bangla-bengali-wght-normal.woff2") format("woff2");
+  unicode-range: U+964-965, U+980-9FE, U+200C-200D, U+25CC;
+}
+
+@theme {
+  --font-sans: "Anek Bangla Variable", system-ui, sans-serif;
+  --color-sky: #66c3ef;
+  --color-ink: #103024;
+  --color-soft: #47604f;
+  --color-hill: #1d5a3c;
+  --color-sea: #0c4f70;
+  --color-sand: #f0c987;
+  --color-mist: #eef5f3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-sand);
+    outline-offset: 3px;
+    border-radius: 3px;
+  }
+  main :focus-visible {
+    outline-color: var(--color-sea);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility wide {
+  font-stretch: 125%;
+}
